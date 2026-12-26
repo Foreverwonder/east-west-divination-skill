@@ -1,0 +1,13 @@
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Runtime / temporary outputs
+*.log
+tmp/
+out/
+result*.json
+test-*.json
+input-*.json
