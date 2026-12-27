@@ -1,0 +1,548 @@
+[
+  {
+    "id": 1,
+    "file": "01.jpg",
+    "zh": "愚者",
+    "en": "The Fool",
+    "source": "m00.jpg"
+  },
+  {
+    "id": 2,
+    "file": "02.jpg",
+    "zh": "魔术师",
+    "en": "The Magician",
+    "source": "m01.jpg"
+  },
+  {
+    "id": 3,
+    "file": "03.jpg",
+    "zh": "女祭司",
+    "en": "The High Priestess",
+    "source": "m02.jpg"
+  },
+  {
+    "id": 4,
+    "file": "04.jpg",
+    "zh": "皇后",
+    "en": "The Empress",
+    "source": "m03.jpg"
+  },
+  {
+    "id": 5,
+    "file": "05.jpg",
+    "zh": "皇帝",
+    "en": "The Emperor",
+    "source": "m04.jpg"
+  },
+  {
+    "id": 6,
+    "file": "06.jpg",
+    "zh": "教皇",
+    "en": "The Hierophant",
+    "source": "m05.jpg"
+  },
+  {
+    "id": 7,
+    "file": "07.jpg",
+    "zh": "恋人",
+    "en": "The Lovers",
+    "source": "m06.jpg"
+  },
+  {
+    "id": 8,
+    "file": "08.jpg",
+    "zh": "战车",
+    "en": "The Chariot",
+    "source": "m07.jpg"
+  },
+  {
+    "id": 9,
+    "file": "09.jpg",
+    "zh": "力量",
+    "en": "Strength",
+    "source": "m08.jpg"
+  },
+  {
+    "id": 10,
+    "file": "10.jpg",
+    "zh": "隐士",
+    "en": "The Hermit",
+    "source": "m09.jpg"
+  },
+  {
+    "id": 11,
+    "file": "11.jpg",
+    "zh": "命运之轮",
+    "en": "Wheel of Fortune",
+    "source": "m10.jpg"
+  },
+  {
+    "id": 12,
+    "file": "12.jpg",
+    "zh": "正义",
+    "en": "Justice",
+    "source": "m11.jpg"
+  },
+  {
+    "id": 13,
+    "file": "13.jpg",
+    "zh": "倒吊人",
+    "en": "The Hanged Man",
+    "source": "m12.jpg"
+  },
+  {
+    "id": 14,
+    "file": "14.jpg",
+    "zh": "死神",
+    "en": "Death",
+    "source": "m13.jpg"
+  },
+  {
+    "id": 15,
+    "file": "15.jpg",
+    "zh": "节制",
+    "en": "Temperance",
+    "source": "m14.jpg"
+  },
+  {
+    "id": 16,
+    "file": "16.jpg",
+    "zh": "恶魔",
+    "en": "The Devil",
+    "source": "m15.jpg"
+  },
+  {
+    "id": 17,
+    "file": "17.jpg",
+    "zh": "高塔",
+    "en": "The Tower",
+    "source": "m16.jpg"
+  },
+  {
+    "id": 18,
+    "file": "18.jpg",
+    "zh": "星星",
+    "en": "The Star",
+    "source": "m17.jpg"
+  },
+  {
+    "id": 19,
+    "file": "19.jpg",
+    "zh": "月亮",
+    "en": "The Moon",
+    "source": "m18.jpg"
+  },
+  {
+    "id": 20,
+    "file": "20.jpg",
+    "zh": "太阳",
+    "en": "The Sun",
+    "source": "m19.jpg"
+  },
+  {
+    "id": 21,
+    "file": "21.jpg",
+    "zh": "审判",
+    "en": "Judgement",
+    "source": "m20.jpg"
+  },
+  {
+    "id": 22,
+    "file": "22.jpg",
+    "zh": "世界",
+    "en": "The World",
+    "source": "m21.jpg"
+  },
+  {
+    "id": 23,
+    "file": "23.jpg",
+    "zh": "权杖王牌",
+    "en": "Ace of Wands",
+    "source": "w01.jpg"
+  },
+  {
+    "id": 24,
+    "file": "24.jpg",
+    "zh": "权杖二",
+    "en": "Two of Wands",
+    "source": "w02.jpg"
+  },
+  {
+    "id": 25,
+    "file": "25.jpg",
+    "zh": "权杖三",
+    "en": "Three of Wands",
+    "source": "w03.jpg"
+  },
+  {
+    "id": 26,
+    "file": "26.jpg",
+    "zh": "权杖四",
+    "en": "Four of Wands",
+    "source": "w04.jpg"
+  },
+  {
+    "id": 27,
+    "file": "27.jpg",
+    "zh": "权杖五",
+    "en": "Five of Wands",
+    "source": "w05.jpg"
+  },
+  {
+    "id": 28,
+    "file": "28.jpg",
+    "zh": "权杖六",
+    "en": "Six of Wands",
+    "source": "w06.jpg"
+  },
+  {
+    "id": 29,
+    "file": "29.jpg",
+    "zh": "权杖七",
+    "en": "Seven of Wands",
+    "source": "w07.jpg"
+  },
+  {
+    "id": 30,
+    "file": "30.jpg",
+    "zh": "权杖八",
+    "en": "Eight of Wands",
+    "source": "w08.jpg"
+  },
+  {
+    "id": 31,
+    "file": "31.jpg",
+    "zh": "权杖九",
+    "en": "Nine of Wands",
+    "source": "w09.jpg"
+  },
+  {
+    "id": 32,
+    "file": "32.jpg",
+    "zh": "权杖十",
+    "en": "Ten of Wands",
+    "source": "w10.jpg"
+  },
+  {
+    "id": 33,
+    "file": "33.jpg",
+    "zh": "权杖侍者",
+    "en": "Page of Wands",
+    "source": "w11.jpg"
+  },
+  {
+    "id": 34,
+    "file": "34.jpg",
+    "zh": "权杖骑士",
+    "en": "Knight of Wands",
+    "source": "w12.jpg"
+  },
+  {
+    "id": 35,
+    "file": "35.jpg",
+    "zh": "权杖王后",
+    "en": "Queen of Wands",
+    "source": "w13.jpg"
+  },
+  {
+    "id": 36,
+    "file": "36.jpg",
+    "zh": "权杖国王",
+    "en": "King of Wands",
+    "source": "w14.jpg"
+  },
+  {
+    "id": 37,
+    "file": "37.jpg",
+    "zh": "圣杯王牌",
+    "en": "Ace of Cups",
+    "source": "c01.jpg"
+  },
+  {
+    "id": 38,
+    "file": "38.jpg",
+    "zh": "圣杯二",
+    "en": "Two of Cups",
+    "source": "c02.jpg"
+  },
+  {
+    "id": 39,
+    "file": "39.jpg",
+    "zh": "圣杯三",
+    "en": "Three of Cups",
+    "source": "c03.jpg"
+  },
+  {
+    "id": 40,
+    "file": "40.jpg",
+    "zh": "圣杯四",
+    "en": "Four of Cups",
+    "source": "c04.jpg"
+  },
+  {
+    "id": 41,
+    "file": "41.jpg",
+    "zh": "圣杯五",
+    "en": "Five of Cups",
+    "source": "c05.jpg"
+  },
+  {
+    "id": 42,
+    "file": "42.jpg",
+    "zh": "圣杯六",
+    "en": "Six of Cups",
+    "source": "c06.jpg"
+  },
+  {
+    "id": 43,
+    "file": "43.jpg",
+    "zh": "圣杯七",
+    "en": "Seven of Cups",
+    "source": "c07.jpg"
+  },
+  {
+    "id": 44,
+    "file": "44.jpg",
+    "zh": "圣杯八",
+    "en": "Eight of Cups",
+    "source": "c08.jpg"
+  },
+  {
+    "id": 45,
+    "file": "45.jpg",
+    "zh": "圣杯九",
+    "en": "Nine of Cups",
+    "source": "c09.jpg"
+  },
+  {
+    "id": 46,
+    "file": "46.jpg",
+    "zh": "圣杯十",
+    "en": "Ten of Cups",
+    "source": "c10.jpg"
+  },
+  {
+    "id": 47,
+    "file": "47.jpg",
+    "zh": "圣杯侍者",
+    "en": "Page of Cups",
+    "source": "c11.jpg"
+  },
+  {
+    "id": 48,
+    "file": "48.jpg",
+    "zh": "圣杯骑士",
+    "en": "Knight of Cups",
+    "source": "c12.jpg"
+  },
+  {
+    "id": 49,
+    "file": "49.jpg",
+    "zh": "圣杯王后",
+    "en": "Queen of Cups",
+    "source": "c13.jpg"
+  },
+  {
+    "id": 50,
+    "file": "50.jpg",
+    "zh": "圣杯国王",
+    "en": "King of Cups",
+    "source": "c14.jpg"
+  },
+  {
+    "id": 51,
+    "file": "51.jpg",
+    "zh": "宝剑王牌",
+    "en": "Ace of Swords",
+    "source": "s01.jpg"
+  },
+  {
+    "id": 52,
+    "file": "52.jpg",
+    "zh": "宝剑二",
+    "en": "Two of Swords",
+    "source": "s02.jpg"
+  },
+  {
+    "id": 53,
+    "file": "53.jpg",
+    "zh": "宝剑三",
+    "en": "Three of Swords",
+    "source": "s03.jpg"
+  },
+  {
+    "id": 54,
+    "file": "54.jpg",
+    "zh": "宝剑四",
+    "en": "Four of Swords",
+    "source": "s04.jpg"
+  },
+  {
+    "id": 55,
+    "file": "55.jpg",
+    "zh": "宝剑五",
+    "en": "Five of Swords",
+    "source": "s05.jpg"
+  },
+  {
+    "id": 56,
+    "file": "56.jpg",
+    "zh": "宝剑六",
+    "en": "Six of Swords",
+    "source": "s06.jpg"
+  },
+  {
+    "id": 57,
+    "file": "57.jpg",
+    "zh": "宝剑七",
+    "en": "Seven of Swords",
+    "source": "s07.jpg"
+  },
+  {
+    "id": 58,
+    "file": "58.jpg",
+    "zh": "宝剑八",
+    "en": "Eight of Swords",
+    "source": "s08.jpg"
+  },
+  {
+    "id": 59,
+    "file": "59.jpg",
+    "zh": "宝剑九",
+    "en": "Nine of Swords",
+    "source": "s09.jpg"
+  },
+  {
+    "id": 60,
+    "file": "60.jpg",
+    "zh": "宝剑十",
+    "en": "Ten of Swords",
+    "source": "s10.jpg"
+  },
+  {
+    "id": 61,
+    "file": "61.jpg",
+    "zh": "宝剑侍者",
+    "en": "Page of Swords",
+    "source": "s11.jpg"
+  },
+  {
+    "id": 62,
+    "file": "62.jpg",
+    "zh": "宝剑骑士",
+    "en": "Knight of Swords",
+    "source": "s12.jpg"
+  },
+  {
+    "id": 63,
+    "file": "63.jpg",
+    "zh": "宝剑王后",
+    "en": "Queen of Swords",
+    "source": "s13.jpg"
+  },
+  {
+    "id": 64,
+    "file": "64.jpg",
+    "zh": "宝剑国王",
+    "en": "King of Swords",
+    "source": "s14.jpg"
+  },
+  {
+    "id": 65,
+    "file": "65.jpg",
+    "zh": "钱币王牌",
+    "en": "Ace of Pentacles",
+    "source": "p01.jpg"
+  },
+  {
+    "id": 66,
+    "file": "66.jpg",
+    "zh": "钱币二",
+    "en": "Two of Pentacles",
+    "source": "p02.jpg"
+  },
+  {
+    "id": 67,
+    "file": "67.jpg",
+    "zh": "钱币三",
+    "en": "Three of Pentacles",
+    "source": "p03.jpg"
+  },
+  {
+    "id": 68,
+    "file": "68.jpg",
+    "zh": "钱币四",
+    "en": "Four of Pentacles",
+    "source": "p04.jpg"
+  },
+  {
+    "id": 69,
+    "file": "69.jpg",
+    "zh": "钱币五",
+    "en": "Five of Pentacles",
+    "source": "p05.jpg"
+  },
+  {
+    "id": 70,
+    "file": "70.jpg",
+    "zh": "钱币六",
+    "en": "Six of Pentacles",
+    "source": "p06.jpg"
+  },
+  {
+    "id": 71,
+    "file": "71.jpg",
+    "zh": "钱币七",
+    "en": "Seven of Pentacles",
+    "source": "p07.jpg"
+  },
+  {
+    "id": 72,
+    "file": "72.jpg",
+    "zh": "钱币八",
+    "en": "Eight of Pentacles",
+    "source": "p08.jpg"
+  },
+  {
+    "id": 73,
+    "file": "73.jpg",
+    "zh": "钱币九",
+    "en": "Nine of Pentacles",
+    "source": "p09.jpg"
+  },
+  {
+    "id": 74,
+    "file": "74.jpg",
+    "zh": "钱币十",
+    "en": "Ten of Pentacles",
+    "source": "p10.jpg"
+  },
+  {
+    "id": 75,
+    "file": "75.jpg",
+    "zh": "钱币侍者",
+    "en": "Page of Pentacles",
+    "source": "p11.jpg"
+  },
+  {
+    "id": 76,
+    "file": "76.jpg",
+    "zh": "钱币骑士",
+    "en": "Knight of Pentacles",
+    "source": "p12.jpg"
+  },
+  {
+    "id": 77,
+    "file": "77.jpg",
+    "zh": "钱币王后",
+    "en": "Queen of Pentacles",
+    "source": "p13.jpg"
+  },
+  {
+    "id": 78,
+    "file": "78.jpg",
+    "zh": "钱币国王",
+    "en": "King of Pentacles",
+    "source": "p14.jpg"
+  }
+]

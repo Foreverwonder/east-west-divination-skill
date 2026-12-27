@@ -45,7 +45,11 @@ metadata:
     - **客观 + 心态**：1 卦 `liuyao`/`qimen`/`horary`（看客观成败与卡点） + 1 次 `tarot`（看双方真实心态与内耗点）
 
 ### 第 3 步：真随机 / 确定性离线排盘（一事只起一次）
-- 调用 `scripts/run-offline.mjs calculate ... --output <result.json> --compact`。
+- 常规术数：调用 `scripts/run-offline.mjs calculate ... --output <result.json> --compact`。
+- **塔罗默认升级为「1909 复古韦特四选一盲选桌 + 龙女式两段验牌」**（详见 [龙女塔罗式两段验牌与盲选规范](references/longnv-tarot-style.md)）：
+  1. 先运行 `node scripts/pick-a-card.mjs deal --question "..." --spread problemSolving --session <s.json> --image <pick.jpg>` 离线锁死 4 组暗牌并渲染 `pick.jpg`（绝不泄露暗牌），展示牌桌请用户凭直觉四选一；
+  2. 用户报出组号（`01–04`）后，运行 `node scripts/pick-a-card.mjs reveal --session <s.json> --group <1-4> --output <result.json> --image <reveal.jpg>` 只揭开所选组（逆位自动 180° 倒置）；
+  3. **先验牌对能量（不剧透未来）**：先给 3–4 条绑死牌面/元素缺失的有棱角现状核对点，等用户确认对上几成后再进入口语犀利深解。
 - **绝对铁律**：随机抽牌、摇卦、求签**只执行一次**；绝不因结果不合心意或脚本误操作自动重试。后续追问一律通过 `--result-file` 或 `repromptToken` 沿用原盘。
 
 ### 第 4 步：反拍马屁客观解盘契约（交付给用户）
@@ -62,6 +66,7 @@ metadata:
 
 无关参考不要一次性全读，按当前任务按需查阅：
 - [大模型时代起卦策略与验证手册](references/ai-era-strategy.md)：定盘交叉 vs 随机不乱叠、1+1 组合、反巴纳姆协议
+- [1909 韦特塔罗盲选桌与龙女式两段验牌](references/longnv-tarot-style.md)：四选一真盲选流程、先验牌对能量、口语化犀利深解
 - [48 项东西方术数速查表](references/method-catalog-48.md)：五大分类、CLI 方法名与适用场景
 - [上游方法路由](references/routing.md) / [常见故障与排障](references/FAQ.md)
 - [出生盘与星盘边界](references/birth-and-astrology.md) / [考时与时间校准](references/time-calibration.md)

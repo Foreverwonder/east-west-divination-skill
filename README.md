@@ -48,13 +48,14 @@
 
 ### 环境要求
 - 本机安装 **Node.js `>= 22.0.0`**（纯本地运行，零 `npm install`，零外部 API）。
+- 如使用 **1909 复古韦特塔罗四选一盲选桌**（生成 `pick.jpg` / `reveal.jpg` 牌桌图），需 Python `3.10+` 与 `Pillow`（`pip install pillow`），零生图额度、100% 离线渲染。
 
 ### 作为 Agent Skill 安装（Antigravity / Claude Code / Cursor / Codex 等）
 ```bash
 git clone https://github.com/Foreverwonder/east-west-divination-skill.git
 ```
 将克隆后的目录放到你的全局或项目 Skills 目录（例如 `~/.gemini/config/skills/east-west-divination` 或 `~/.claude/skills/east-west-divination`），新开对话即可一句话触发，例如：
-- “帮我抽个三张时间流塔罗，看看未来一个月我推进这个项目的最大阻力在哪，别安慰我直说风险。”
+- “帮我摆一桌四选一塔罗，看看我接下来的感情走向。”（自动出 1909 复古韦特 4 卡盲选桌 → 你选组 → 先验牌对能量 → 确认对频后再深解）
 - “我是 YYYY-MM-DD HH:MM 出生在 XX 城市，用八字 + 西洋星盘帮我交叉看看今年事业重心。”
 - “起一卦六爻，问下个月谈这个合作能不能顺利签下来。”
 
@@ -67,10 +68,14 @@ node scripts/run-offline.mjs methods
 node scripts/run-offline.mjs schema tarot
 node scripts/run-offline.mjs schema astrolabe
 
-# 3. 离线执行（run-offline.mjs 会自动剥离 Windows PowerShell UTF-8 BOM）
+# 3. 1909 复古韦特塔罗四选一盲选桌（零剧透锁定 4 组暗牌 + 渲染牌桌图）
+node scripts/pick-a-card.mjs deal --question "我的问题" --spread problemSolving --session session.json --image pick.jpg
+node scripts/pick-a-card.mjs reveal --session session.json --group 2 --output result.json --image reveal.jpg
+
+# 4. 常规离线执行（run-offline.mjs 会自动剥离 Windows PowerShell UTF-8 BOM）
 node scripts/run-offline.mjs calculate tarot --input-file input.json --output result.json --compact
 
-# 4. 原盘追问（严禁重抽）
+# 5. 原盘追问（严禁重抽）
 node scripts/run-offline.mjs reprompt tarot --result-file result.json --question "那我第一步最该避开什么坑？"
 ```
 
@@ -83,12 +88,17 @@ east-west-divination-skill/
 ├── SKILL.md                          # Agent Skill 主入口（策略 + 路由 + 解盘契约）
 ├── README.md                         # 项目说明
 ├── LICENSE                           # MIT 协议（含上游署名）
+├── assets/
+│   └── rws-1909/                     # 1909 公版复古韦特塔罗 78 张全彩原图 + deck.json
 ├── licenses/                         # 离线引擎及全部第三方 MIT 许可原文
 ├── scripts/
 │   ├── mingyu.mjs                    # 纯离线 48 项确定性排盘/真随机抽牌引擎（命语 V2 v2.2.2）
-│   └── run-offline.mjs               # 跨平台离线调用包装器（自动修复 Windows BOM）
+│   ├── run-offline.mjs               # 跨平台离线调用包装器（自动修复 Windows BOM）
+│   ├── pick-a-card.mjs               # 四选一密码学盲选锁定与揭牌引擎（防偷换/防重抽）
+│   └── render-table.py               # Pillow 离线复古暗夜丝绒金边牌桌渲染器（逆位 180° 倒置）
 ├── references/
 │   ├── ai-era-strategy.md            # 大模型时代起卦流程策略与实证指南
+│   ├── longnv-tarot-style.md         # 四选一盲选 + 龙女式两段验牌与口语犀利深解规范
 │   ├── method-catalog-48.md          # 48 项东西方术数五大类速查表
 │   └── ...                           # 上游 10 份细分领域规则与排障参考
 └── templates/
@@ -99,4 +109,5 @@ east-west-divination-skill/
 
 - 本项目以 **MIT License** 开源。
 - 内置离线排盘引擎 `scripts/mingyu.mjs` 及 10 份基础术数参考文档源自优秀开源项目 **[Brhiza/mingyu](https://github.com/Brhiza/mingyu)**（`v2.2.2`，MIT License），底层集成 `astronomy-engine`、`caelus`、`tyme4ts` 等开源天文与历法库，相关原始许可均完整保留于 `licenses/` 目录。
+- 内置 1909 公版复古韦特塔罗 78 张牌面图像（`assets/rws-1909/`）整理自 MIT 开源仓库 **[metabismuth/tarot-json](https://github.com/metabismuth/tarot-json)**，许可原文保留于 `licenses/RWS-TAROT-JSON-LICENSE`。
 - 所有命理与占卜结果仅供传统文化研究、自我反思与决策辅助视角参考，不构成医疗、法律或投资建议。
