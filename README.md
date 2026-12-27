@@ -41,7 +41,7 @@
    - **一事只起一次**：代码真随机排盘，追问一律用 `reprompt` / `repromptToken` 锁死原盘，绝不重摇；
    - **反拍马屁契约**：先直说不利信号与风险，盘面冲突直接摊开，最后给 2～3 条现实可执行建议；
    - **事前封存验证本**：用 [`templates/verification-ledger.md`](templates/verification-ledger.md) 记下预判，到期核对真实结果；
-   - **反上下文污染与防套话**：严禁中途停顿问“对不对”套反馈；揭牌后**单轮一次性封死交付**，并支持**失忆盲解子代理（Zero-Context Blind Subagent）**先屏蔽提问词与历史对话纯看牌盲断，再逐条核对用户问题。
+   - **用对工具、单轮自然直解**：不中途停顿套话问“对不对”；揭牌后单轮一口气交完。看长期底色与未来伴侣画像优先用**定盘交叉（八字 + 紫微 + 西洋星盘）**，不拿随机塔罗硬猜。
 
 ---
 
@@ -56,7 +56,7 @@
 git clone https://github.com/Foreverwonder/east-west-divination-skill.git
 ```
 将克隆后的目录放到你的全局或项目 Skills 目录（例如 `~/.gemini/config/skills/east-west-divination` 或 `~/.claude/skills/east-west-divination`），新开对话即可一句话触发，例如：
-- “帮我摆一桌四选一塔罗，看看我接下来的感情走向。”（先定问题 → 出 1909 复古韦特 4 卡盲选桌 → 你选组 → 失忆盲解子代理单轮一次性封死交付，防套话与上下文污染）
+- “帮我摆一桌四选一塔罗，看看我接下来的感情走向。”（先定问题 → 出 1909 复古韦特 4 卡选牌桌 → 你选组 → 揭牌后单轮自然直解）
 - “我是 YYYY-MM-DD HH:MM 出生在 XX 城市，用八字 + 西洋星盘帮我交叉看看今年事业重心。”
 - “起一卦六爻，问下个月谈这个合作能不能顺利签下来。”
 
@@ -99,7 +99,7 @@ east-west-divination-skill/
 │   └── render-table.py               # Pillow 离线复古暗夜丝绒金边牌桌渲染器（逆位 180° 倒置）
 ├── references/
 │   ├── ai-era-strategy.md            # 大模型时代起卦流程策略与实证指南
-│   ├── longnv-tarot-style.md         # 四选一盲选 + 单轮封死交付与失忆盲解子代理协议
+│   ├── longnv-tarot-style.md         # 四选一选牌桌 + 单轮自然直解与选法边界指南
 │   ├── method-catalog-48.md          # 48 项东西方术数五大类速查表
 │   └── ...                           # 上游 10 份细分领域规则与排障参考
 └── templates/
